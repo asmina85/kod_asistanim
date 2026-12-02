@@ -25,7 +25,7 @@ Sistem başlangıçta saat değerini 1, su seviyesini 42 metre olarak belirler. 
 Su seviyesi 50 metreyi aştığında döngü sona erer. Tahliye saati ve kritik su seviyesi ekrana yazdırılır.
 
 Örnek olarak birinci saatte 42 metre, ikinci saatte 48 metre ve üçüncü saatte 55 metre su seviyesi ölçülür. Üçüncü saatte kritik eşik aşıldığı için sistem tahliye uyarısı verir.
-!Kritik Eşik Akış(kritik_esik.png)
+![Kritik Eşik Akış](kritik_esik.png)
 
 ## Kaynakça
 
